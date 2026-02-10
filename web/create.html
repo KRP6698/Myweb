@@ -1,0 +1,53 @@
+
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>สร้างโพสต์ | อดีต-ปัจจุบัน-อนาคต</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">อดีต-ปัจจุบัน-อนาคต</div>
+    <nav class="nav">
+      <a href="timeline.html">ไทม์ไลน์</a>
+      <a href="login.html" class="btn">ล็อกอิน</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>สร้างโพสต์ใหม่</h2>
+    <form id="createPostForm">
+      <label>หัวข้อ
+        <input type="text" name="title" required />
+      </label>
+
+      <label>เนื้อหา
+        <textarea name="content" rows="6" required></textarea>
+      </label>
+
+      <label>ช่วงเวลา
+        <select name="period" required>
+          <option value="PAST">อดีต</option>
+          <option value="PRESENT">ปัจจุบัน</option>
+          <option value="FUTURE">อนาคต</option>
+        </select>
+      </label>
+
+      <label>แท็ก (คั่นด้วยเครื่องหมาย ,)
+        <input type="text" name="tags" placeholder="เช่น โรงเรียน,ทำงาน,ครอบครัว" />
+      </label>
+
+      <label>ภาพประกอบ (เลือกหลายภาพได้)
+        <input type="file" id="imageInput" accept="image/*" multiple />
+      </label>
+      <div id="imagePreview" class="preview"></div>
+
+      <button type="submit" class="btn primary">เผยแพร่</button>
+    </form>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

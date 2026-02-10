@@ -1,0 +1,35 @@
+
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>โพสต์ | อดีต-ปัจจุบัน-อนาคต</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">อดีต-ปัจจุบัน-อนาคต</div>
+    <nav class="nav">
+      <a href="timeline.html">ไทม์ไลน์</a>
+      <a href="create.html" class="btn">สร้างโพสต์</a>
+      <a href="login.html" class="btn">ล็อกอิน</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <article id="postDetail"></article>
+
+    <section class="comments">
+      <h3>คอมเมนต์</h3>
+      <div id="commentList"></div>
+      <form id="commentForm">
+        <textarea name="comment" rows="3" placeholder="เขียนคอมเมนต์..." required></textarea>
+        <button type="submit" class="btn">ส่งคอมเมนต์</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

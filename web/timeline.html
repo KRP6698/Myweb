@@ -1,0 +1,40 @@
+
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ไทม์ไลน์ | อดีต-ปัจจุบัน-อนาคต</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">อดีต-ปัจจุบัน-อนาคต</div>
+    <nav class="nav">
+      <a href="index.html">หน้าแรก</a>
+      <a href="create.html" class="btn">สร้างโพสต์</a>
+      <a href="login.html" class="btn">ล็อกอิน</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="filter-bar">
+      <input id="searchInput" type="search" placeholder="ค้นหาโพสต์..." />
+      <div class="tabs">
+        <button data-filter="ALL" class="active">ทั้งหมด</button>
+        <button data-filter="PAST">อดีต</button>
+        <button data-filter="PRESENT">ปัจจุบัน</button>
+        <button data-filter="FUTURE">อนาคต</button>
+      </div>
+    </div>
+
+    <section id="postList" class="grid"></section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2025</small>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
